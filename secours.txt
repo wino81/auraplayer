@@ -1,1 +1,13 @@
-rien pour le moment
+LIENS DE SECOURS AURAPLAYER
+Colle le nouveau lien juste après le signe =
+Laisse vide ce qui marche encore.
+
+version = 
+apk = 
+exe = 
+
+EXPLICATIONS (ne rien changer ici)
+version : le lien du fichier version.txt
+apk : le lien de auraplayer.apk, pour les box et les téléphones
+exe : le lien de auraplayer.exe, pour les PC Windows
+Quand c'est fini : bouton vert Commit changes, en haut à droite.
